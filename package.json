@@ -1,0 +1,29 @@
+{
+  "name": "threads-pull",
+  "version": "2.0.0",
+  "description": "Enhanced backend service to pull media from Threads, Instagram, and Facebook posts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server-v2.js",
+    "dev": "nodemon server-v2.js",
+    "start:v1": "node server.js",
+    "dev:v1": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "metadownloader": "^1.0.0",
+    "morgan": "^1.10.1",
+    "node-cache": "^5.1.2",
+    "puppeteer": "^21.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
